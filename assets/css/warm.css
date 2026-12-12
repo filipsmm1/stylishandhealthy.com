@@ -1,33 +1,34 @@
 /* ==========================================================================
    STYLISHANDHEALTHY: WARM LAYER
-   Loaded after reader.css on every page. Takes the palette and paper feel of
-   the cut-paper covers (peach, terracotta, sage, mustard on cream) and gives
+   Loaded after reader.css on every page. Brand palette: pink, matcha and
+   white (variable names --terra/--sage are kept for history: --terra is the
+   pink accent, --sage/--mustard are matcha tones). Gives
    the site softer surfaces, rounded cards and coloured section bands, while
    keeping the reading column calm.
    ========================================================================== */
 
 :root {
-  --paper: #fdf6ec;
-  --paper-2: #f9ecdb;
-  --paper-3: #f4e1ca;
-  --card: #fffbf5;
-  --ink: #33251c;
-  --ink-2: #5b4638;
-  --ink-3: #85695a;
-  --rule: #ecdac5;
+  --paper: #fffcfc;
+  --paper-2: #fdf1f4;
+  --paper-3: #f9e3ea;
+  --card: #ffffff;
+  --ink: #2d2a29;
+  --ink-2: #524c49;
+  --ink-3: #78706c;
+  --rule: #f1e0e5;
 
-  --terra: #c45f3c;
-  --terra-dk: #a34a2b;
-  --peach: #f7d5bf;
-  --blush: #f3c6b6;
-  --sage: #9db37f;
-  --sage-lt: #e6ecd8;
-  --green: #4f6a37;
-  --green-dk: #3c5229;
-  --mustard: #e3ac45;
-  --mustard-lt: #f9e7bd;
-  --pink-deep: #b4505f;
-  --mark: #fbd9c8;
+  --terra: #c94f78;
+  --terra-dk: #a83c62;
+  --peach: #fadbe4;
+  --blush: #f6c6d4;
+  --sage: #8fb069;
+  --sage-lt: #e9f1de;
+  --green: #4f6d33;
+  --green-dk: #3e5a28;
+  --mustard: #a9c48a;
+  --mustard-lt: #e6efd8;
+  --pink-deep: #b8466f;
+  --mark: #fbd7e2;
 
   --cream: var(--paper);
   --cream-warm: var(--paper-2);
@@ -36,10 +37,10 @@
 
   --radius: 12px;
   --radius-lg: 22px;
-  --shadow-sm: 0 1px 2px rgba(92, 56, 32, .06), 0 2px 8px rgba(92, 56, 32, .05);
-  --shadow: 0 2px 4px rgba(92, 56, 32, .05), 0 10px 28px rgba(92, 56, 32, .09);
-  --shadow-lg: 0 4px 10px rgba(92, 56, 32, .07), 0 22px 48px rgba(92, 56, 32, .13);
-  --grain: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .45 0 0 0 0 .3 0 0 0 0 .2 0 0 0 .06 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  --shadow-sm: 0 1px 2px rgba(110, 50, 75, .06), 0 2px 8px rgba(110, 50, 75, .05);
+  --shadow: 0 2px 4px rgba(110, 50, 75, .05), 0 10px 28px rgba(110, 50, 75, .09);
+  --shadow-lg: 0 4px 10px rgba(110, 50, 75, .07), 0 22px 48px rgba(110, 50, 75, .13);
+  --grain: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .5 0 0 0 0 .35 0 0 0 0 .4 0 0 0 .035 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
 }
 
 /* Soft paper grain on the page */
@@ -111,14 +112,14 @@ html body .home-intro {
   padding-top: 64px !important;
   padding-bottom: 72px !important;
   background:
-    radial-gradient(ellipse 60% 70% at 85% 45%, rgba(247, 213, 191, .75), transparent 70%),
-    radial-gradient(ellipse 40% 50% at 8% 100%, rgba(230, 236, 216, .9), transparent 70%),
+    radial-gradient(ellipse 60% 70% at 85% 45%, rgba(250, 219, 228, .8), transparent 70%),
+    radial-gradient(ellipse 40% 50% at 8% 100%, rgba(233, 241, 222, .95), transparent 70%),
     var(--paper) var(--grain);
 }
 .home-kicker {
   display: inline-block;
   background: var(--mustard-lt);
-  color: #7a5414 !important;
+  color: #3e5a28 !important;
   border-radius: 999px;
   padding: 6px 14px;
   font-weight: 600 !important;
@@ -131,7 +132,7 @@ html body .home-intro {
   box-shadow: var(--shadow);
   padding: 5px;
 }
-.home-search:focus-within { border-color: var(--terra) !important; box-shadow: 0 0 0 4px rgba(196, 95, 60, .14), var(--shadow) !important; }
+.home-search:focus-within { border-color: var(--terra) !important; box-shadow: 0 0 0 4px rgba(201, 79, 120, .14), var(--shadow) !important; }
 .home-search input { padding: 12px 18px !important; }
 .home-search button { background: var(--terra) !important; border-radius: 999px; padding: 0 26px !important; }
 .home-search button:hover { background: var(--terra-dk) !important; }
@@ -248,11 +249,11 @@ html body .home-printables {
 }
 .home-printables img { border: 6px solid #fff !important; border-radius: 10px !important; box-shadow: var(--shadow-lg); transform: rotate(-4deg) !important; }
 
-/* ---- Newsletter band: terracotta ---------------------------------------------------------- */
+/* ---- Newsletter band: soft pink ---------------------------------------------------------- */
 html body .nw-strip {
   position: relative;
   overflow: hidden;
-  background: var(--terra) !important;
+  background: var(--blush) var(--grain) !important;
   border-top: 0 !important;
 }
 html body .nw-strip::before {
@@ -260,7 +261,7 @@ html body .nw-strip::before {
   position: absolute;
   left: auto; right: -40px; top: -60px; bottom: auto;
   width: 300px; height: 260px;
-  background: rgba(255, 255, 255, .1);
+  background: rgba(255, 255, 255, .35);
   border-radius: 58% 42% 61% 39% / 47% 55% 45% 53%;
   pointer-events: none;
 }
@@ -269,24 +270,24 @@ html body .nw-strip::after {
   position: absolute;
   right: 180px; bottom: -90px;
   width: 200px; height: 180px;
-  background: rgba(227, 172, 69, .35);
+  background: rgba(169, 196, 138, .45);
   border-radius: 45% 55% 40% 60% / 55% 45% 55% 45%;
   pointer-events: none;
 }
 html body .nw-strip > * { position: relative; z-index: 1; }
-html body .nw-strip h2 { color: #fff !important; }
-html body .nw-strip p, html body .nw-strip .nw-note { color: rgba(255, 255, 255, .88) !important; }
-html body .nw-strip .sl { color: #fff !important; }
+html body .nw-strip h2 { color: var(--ink) !important; }
+html body .nw-strip p, html body .nw-strip .nw-note { color: var(--ink-2) !important; }
+html body .nw-strip .sl { color: var(--green-dk) !important; }
 html body .nw-form input { border-radius: 999px !important; border: 0 !important; background: #fff !important; padding-left: 20px !important; }
 html body .nw-form .btn, html body .nw-form button {
   border-radius: 999px !important;
-  background: var(--ink) !important;
+  background: var(--green-dk) !important;
   color: #fff !important;
 }
-html body .nw-form .btn:hover, html body .nw-form button:hover { background: #000 !important; }
+html body .nw-form .btn:hover, html body .nw-form button:hover { background: var(--green) !important; }
 
 /* ---- Footer: warm cocoa ------------------------------------------------------------------- */
-html body footer { background: #3b2a21; }
+html body footer { background: #34492a; }
 .ft-s { border-radius: 50% !important; }
 
 /* ---- Blog list cards ------------------------------------------------------------------------ */
@@ -305,7 +306,7 @@ html body .blog-grid .bc .bc-body { padding-right: 8px; align-self: center; }
 html body .blog-grid .bc .bc-img { aspect-ratio: 16 / 9 !important; align-self: center; }
 html body .bc-cat {
   background: var(--mustard-lt) !important;
-  color: #7a5414 !important;
+  color: #3e5a28 !important;
   border-radius: 999px !important;
 }
 html body .bc-rd { color: var(--terra-dk) !important; }
@@ -322,7 +323,7 @@ html body .blog-pager button[aria-current] { background: var(--terra); border-co
 html body .article-hero { background: var(--paper-2) var(--grain) !important; }
 
 /* ---- Articles: warm accents only, reading column stays calm --------------------------------- */
-html body.article-page :is(.article-content, .article-body, article) a:not([class]) { color: var(--terra-dk); text-decoration-color: rgba(196, 95, 60, .4); }
+html body.article-page :is(.article-content, .article-body, article) a:not([class]) { color: var(--terra-dk); text-decoration-color: rgba(201, 79, 120, .4); }
 html body.article-page :is(.article-content, .article-body, article) a:not([class]):hover { text-decoration-color: currentColor; }
 html body.article-page :is(.article-content, .article-body, article) img { border-radius: 14px; }
 html body.article-page :is(.article-content, .article-body, article) blockquote { border-left-color: var(--terra) !important; background: var(--paper-2); border-radius: 0 12px 12px 0; }
