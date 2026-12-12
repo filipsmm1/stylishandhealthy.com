@@ -423,3 +423,16 @@ html body.answers-page .answers-form {
 html body.answers-page .answers-form:focus-within { animation-duration: 2s; box-shadow: 0 24px 70px rgba(0, 0, 0, .5), 0 0 60px rgba(155, 123, 255, .45) !important; }
 html body.answers-page .answers-form::before, html body.answers-page .answers-form::after { display: none !important; }
 @media (prefers-reduced-motion: reduce) { html body.answers-page .answers-form { animation: none !important; } }
+
+/* related answers under the main answer */
+html body.answers-page .answer-related-heading {
+  margin: 38px 0 14px !important;
+  color: var(--lilac) !important;
+  font: 600 .74rem/1 var(--body) !important;
+  letter-spacing: .18em !important;
+  text-transform: uppercase;
+}
+html body.answers-page .answer-related-grid { display: grid !important; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)) !important; gap: 14px !important; }
+html body.answers-page .answer-related-grid .answer-result-card { padding: 20px !important; }
+html body.answers-page .answer-related-grid .answer-copy { font-size: .95rem !important; }
+html body.answers-page .answer-related-grid .answer-source { flex-direction: column; align-items: flex-start !important; gap: 12px; }
