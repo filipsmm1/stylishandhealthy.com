@@ -14,7 +14,7 @@
 <link href="/assets/images/logo-180.png" rel="apple-touch-icon"/>
 <link href="https://fonts.googleapis.com" rel="preconnect"/>
 <link crossorigin="" href="https://fonts.gstatic.com" rel="preconnect"/>
-<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400..600;1,6..72,400..500&amp;family=Instrument+Sans:wght@400..600&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT,WONK@0,9..144,400..700,100,1;1,9..144,400..700,100,1&amp;family=Plus+Jakarta+Sans:ital,wght@0,400..700;1,400..700&amp;family=Caveat:wght@500..700&amp;display=swap" rel="stylesheet"/>
 <link href="/assets/css/styles.css" rel="stylesheet"/>
 <style>
 
@@ -1163,7 +1163,7 @@
  }
 </style>
 <link href="/assets/css/reader.css?v=20261121" rel="stylesheet"/>
-<link href="/assets/css/warm.css?v=20261212" rel="stylesheet"/>
+<link href="/assets/css/warm.css?v=20261212b" rel="stylesheet"/>
 <style data-pager="true">
 html body .blog-grid .bc.is-off { display: none !important; }
 html body .blog-pager { display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 6px; margin: 34px auto 8px; max-width: 980px; }
@@ -1802,10 +1802,13 @@ html body .blog-pager .pg-count { flex-basis: 100%; text-align: center; font-siz
  const query = normalizeText(searchInput ? searchInput.value : "");
  const ordered = Array.from(grid.querySelectorAll(".bc"));
  const hits = ordered.filter(card => matches(card, query));
- const pages = Math.max(1, Math.ceil(hits.length / PER_PAGE));
+ const FIRST = PER_PAGE + 1; // page 1: one featured story + a full grid
+ const pages = Math.max(1, 1 + Math.ceil(Math.max(0, hits.length - FIRST) / PER_PAGE));
  page = Math.min(Math.max(1, page), pages);
- const onPage = new Set(hits.slice((page - 1) * PER_PAGE, page * PER_PAGE));
- ordered.forEach(card => card.classList.toggle("is-off", !onPage.has(card)));
+ const start = page === 1 ? 0 : FIRST + (page - 2) * PER_PAGE;
+ const onPage = new Set(hits.slice(start, page === 1 ? FIRST : start + PER_PAGE));
+ ordered.forEach(card => { card.classList.toggle("is-off", !onPage.has(card)); card.classList.remove("feat-on"); });
+ if (page === 1 && hits[0]) hits[0].classList.add("feat-on");
  if (emptyState) emptyState.style.display = hits.length ? "none" : "block";
  renderPager(pages);
  setUrlPage();
