@@ -2,6 +2,9 @@
   'use strict';
 
   const articleCatalog = [
+    { title: 'Itchy Eyelids After Gel Nails? Your Hands Can Look Fine', url: '/blog/gel-nail-allergy-itchy-eyelids', image: '/assets/images/gel-nail-allergy-itchy-eyelids-art.webp', category: 'Skincare Science' },
+    { title: 'Why Do Pimple Patches Turn White? Is It Really All Pus?', url: '/blog/why-do-pimple-patches-turn-white', image: '/assets/images/why-do-pimple-patches-turn-white-art.webp', category: 'Skincare Science' },
+    { title: 'Does Creatine Cause Hair Loss? What 37 Scalps Can Tell Us', url: '/blog/does-creatine-cause-hair-loss', image: '/assets/images/does-creatine-cause-hair-loss-art.webp', category: 'Hair and scalp' },
     { title: 'Is the Glass Skin Routine Bad for Your Skin? What New Research Found', url: '/blog/is-glass-skin-routine-bad-for-skin-barrier', image: '/assets/images/is-glass-skin-routine-bad-for-skin-barrier-art.webp', category: 'Skincare Science' },
     { title: 'Does Volufiline Work? The Ordinary Plumping Serum, Checked', url: '/blog/does-volufiline-work', image: '/assets/images/does-volufiline-work-art.webp', category: 'Skincare Science' },
     { title: 'Ectoin in Skincare: Does the Viral Ingredient Actually Work?', url: '/blog/what-is-ectoin-skincare', image: '/assets/images/what-is-ectoin-skincare-art.webp', category: 'Skincare Science' },
